@@ -1,0 +1,1 @@
+# Solarboot-Skipper-Handbuch
